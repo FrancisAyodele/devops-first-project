@@ -48,3 +48,4 @@ echo "=== Hostname ===" && hostname && \
 echo -e "\n=== IP Addresses ===" && ip addr show && \
 echo -e "\n=== Active Connections ===" && ss -tuln && \
 echo -e "\n=== Neighbors ===" && ip neigh
+ls
